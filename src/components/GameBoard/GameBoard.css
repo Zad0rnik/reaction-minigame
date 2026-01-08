@@ -1,0 +1,56 @@
+.game-board {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 1vw, 8px);
+  padding: clamp(12px, 2vw, 24px);
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  border-radius: 16px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.game-board__row {
+  display: flex;
+  gap: clamp(4px, 1vw, 8px);
+}
+
+.game-board__row .cell {
+  width: clamp(28px, 6vw, 48px);
+  height: clamp(28px, 6vw, 48px);
+}
+
+@media (max-width: 480px) {
+  .game-board {
+    padding: 10px;
+    gap: 3px;
+  }
+
+  .game-board__row {
+    gap: 3px;
+  }
+
+  .game-board__row .cell {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+  }
+}
+
+@media (min-width: 768px) {
+  .game-board__row .cell {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .game-board__row .cell {
+    width: 48px;
+    height: 48px;
+  }
+}
+
